@@ -1,0 +1,4 @@
+DHL Teltonic
+
+PLC IP:11.200.1.1
+Port:X12
